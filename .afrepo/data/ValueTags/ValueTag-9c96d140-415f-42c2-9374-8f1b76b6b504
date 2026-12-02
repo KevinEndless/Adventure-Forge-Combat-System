@@ -1,13 +1,7 @@
 {
 "$type":"EndlessAdv.AuthDatas.ValueTagData, Assembly-CSharp",
 "ID":"ValueTag-9c96d140-415f-42c2-9374-8f1b76b6b504",
-"componentDatas":{"$type":"System.Collections.Generic.List`1[[EAObjComponentData, Assembly-CSharp]], mscorlib","$values":[
-{"$type":"EAOBJNameComponentData, Assembly-CSharp","objName":"Dead","ID":"1fc8a5da-5da4-4a64-b9e9-f4f924125bcc","isActive":false},
-{"$type":"EAOBJDescriptionComponentData, Assembly-CSharp","description":null,"ID":"0c921500-beda-403b-9139-492597de4c99","isActive":false},
-{"$type":"EAObjTagCategoriesOwnerComponentData, Assembly-CSharp","categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"ID":"24d1e0b7-8d59-435d-b52f-608754cd94a3","isActive":false},
-{"$type":"EAObjValueTagTypeComponentData, Assembly-CSharp","tagType":0,"ID":"c9c04e9f-baf6-46cc-a633-9571fa210f48","isActive":false},
-{"$type":"EAOBJDefaultValueTagComponentData, Assembly-CSharp","DefaultValue":"","ID":"594687ce-6002-43b7-af16-0b13b9ae0534","isActive":false}
-]},
+"componentDatas":{"EAOBJNameComponentData":{"objName":"Dead","isActive":false},"EAOBJDescriptionComponentData":{"description":null,"isActive":false},"EAObjTagCategoriesOwnerComponentData":{"categoriesIDs":{"$type":"System.Collections.Generic.List`1[[System.String, mscorlib]], mscorlib","$values":[]},"isActive":false},"EAObjValueTagTypeComponentData":{"tagType":0,"isActive":false},"EAOBJDefaultValueTagComponentData":{"DefaultValue":"","isActive":false}},
 "ToolName":"Dead",
 "AuthorName":"",
 "dataVersion":16,
